@@ -1,0 +1,7 @@
+model,solids,lamp_x_mm,lamp_y_mm,lamp_z_mm,projection_iou_pct,ray_samples,ray_disagreements,min_separating_gap_lower_bound_mm
+nectar,34,0,0,860,99.9999997,20000,0,4.027054
+nectar,34,-75,0,860,17.7021731,20000,0,4.027054
+nectar,34,100,45,860,9.620435,20000,0,4.027054
+cutter,22,0,0,860,99.9999997,20000,0,3.039381
+cutter,22,-75,0,860,27.7469038,20000,0,3.039381
+cutter,22,100,45,860,18.2343286,20000,0,3.039381
